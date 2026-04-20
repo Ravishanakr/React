@@ -1,0 +1,9 @@
+#ImageComp {
+  margin: 100px auto;
+  width: 400px;
+  box-shadow: 0 0 10px green;
+  padding: 80px;
+}
+#ImageComp button {
+  margin-right: 30px;
+}

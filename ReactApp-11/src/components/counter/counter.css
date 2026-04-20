@@ -1,0 +1,12 @@
+.reducerCounter {
+  margin: 100px auto;
+  text-align: center;
+  border: 1px solid green;
+  width: 400px;
+  padding: 30px;
+  color: rgb(7, 114, 7);
+}
+
+.reducerCounter button {
+  margin-right: 20px;
+}
