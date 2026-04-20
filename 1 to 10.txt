@@ -1,0 +1,216 @@
+Class-01
+========
+What is React 
+->React is JavaScript Librery 
+->Librery is a Predefined Functions or classes or Object
+->React is Used to Build UI components 
+->UI(User Iterface) is a Collection of Components
+
+
+
+class:02
+========
+->why react is used to create user interface
+
+->Creating UI (Button) is easy in HTML and we cannot re use the same logic 
+->Creating UI in JS looks littile complex and Here we can re use the logic 
+
+->What is the purpose of React Js:
+
+->But in React Creating is Easy and Simple Like HTML
+->In React We can Reuse as UI Multiple Times
+
+class-03:
+=========
+->create simple buttuon using React 
+
+1)create file
+2)add basic code of html 
+3)Add script tag inside the <body> Tag so that we can write react code 
+4)Integrate React js with HTML code 
+5)create React Element 
+   
+    var reactelement=React.createElement('tagName',{object},children);
+	
+6)Add React Element inside the dom 
+ ->ReactDOM is a Librery which is used to add React Elements iside the dom 
+ ->Integrate React DOM in HTML Document
+
+
+
+->creating UI in React is simple or complex?
+A)complex,html is easy 
+
+JSX
+====
+->JSX - Java Script and XML
+->As a react Devloper you should create JSX elemenets 
+->JSX elements converted to into React Elements 
+->babel we will use to convert JSX elements into React Elements 
+->once those are converted we need to give ReactDOM
+->JSX elements similar to HTML
+
+
+
+class 04
+========
+->Dev ->React ->React Elements ->DOM using ReactDOM  --UI
+
+->Dev->JSX elements ---babel compiler -->React Elements--React Dom--->DOM --UI
+
+
+How to create H2 in JSX 
+=======================
+->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <script type="text/babel">
+      var container = <button>Jsx Elements</button>;
+
+      //internally babel will convert JSX elements to React Elements and give it back to React DOM
+      ReactDOM.render(container, document.getElementById("root"));
+    </script>
+  </body>
+</html>
+
+
+class-05
+========
+->How to add JavaScript Code inside the JSX element 
+
+syntax:
+======= 
+
+-><jsx-element>{java script code}</jsx>
+-><jsx-element attribute={java script}></jsx-element>
+
+
+->How to create UI in inside javascript function 
+
+
+->
+
+
+class-06
+========
+->In React ,When ever we want create any UI then,that UI we will always create a Javascript Function
+->Why we have to create UI inside JS function 
+->we can re use the UI
+->we can pass dynamic date to UI
+
+
+Functional Component in React
+=============================
+->it is simple javaScript Function whose name starts with Uppercase and which returns User Interface(JSX or React Elements)
+
+There are 2 types of components 
+
+->Function component 
+->class component -->not recomended use 
+ 
+->component represet view on the screen or on the web page 
+->React application is collection of components 
+
+
+
+class--07
+=========
+->Any function whose Name is started withUpper case and which returns JSX or Ui is called functional component
+
+->Any Component which we assigned to ReactDOM,that component is considered as Parent Component for 
+Entire Application 
+
+->Rendering ==calling 
+
+
+->Difrrences b/w Js function and React Functional Component 
+  -React Functional Component always starts with UpperCase 
+  ->Normal Js Functionl there is no restriction 
+  
+  ->React Functional Component return JSX
+  ->Normal Js Functionl can return any kind of values 
+  
+  ->RFC contains JSX code 
+  ->NJF does not contain any JSX code 
+  
+  
+
+Note
+=====
+->Using Attribute concept we can pass arguments to the component if it is rendered in the element or 
+  Tag format 
+  
+
+Props
+=====
+->Propes are the properties of the component 
+->Props are used to pass dynamic data or input to the component
+->Props are used to share the data from Parent comp to child comp
+
+Note:
+====
+->Functional component first parameter will be always object 
+->This object stores props or this object contains set of props as a properties 
+
+class-08
+=========
+->
+
+
+
+
+
+class-09:
+=========
+Basic React Applicaion 
+
+->Installed preconfigured 
+->easy and simple to install configure other libraries 
+->Optimised code for production 
+->Devlopment Server 
+->start, stop and loading app or project inside this dev server 
+->it will one url acess our application in any sever 
+
+
+Create a basic React Application using vlite 
+============================================
+->create a folder in any drive and open in the terminal  
+->open https://vite.dev/guide/ and npm create vite@latest
+-> go to Getting Started and scroll down you will find  ===> npm create vite@latest
+
+
+class-10
+=========
+->Every Component should have their own file name 
+->Component name should be same as a file name 
+->All .jsx .js or .css files should be created inside src folder only 
+
+
+
+->Class vs className in React 
+->class is reserved word in javascript and React
+
+
+
+
+
+
+
