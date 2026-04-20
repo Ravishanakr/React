@@ -1,0 +1,318 @@
+Class 11
+========
+->As a Developer We are using Directly Dom APIs to Manipulate DOM 
+->if we have Good Amount of Knowledge on DOM Then Only We can Improves the performence of application(for that we need to use DOM APIs efficently)
+
+->AS a devloper we should tell to the react how our DOM should be Manipulate
+
+States:
+=======
+->State is a special variable in React where we can store any type of Data
+->State data we can bind with JSX element 
+->Whenever State gets updated,internally react take care updating UI with new State Data.
+
+
+->How to create or get a State variable 
+  -using useState(),we can get a state variable
+  -var[state,setState]=useState()
+    
+	var[state(variable),setState(setter Function)]=useState()
+	
+How to Update State Variable 
+->Using setter function i.e setState() we can upadate the data of state variable 
+
+Class 12:
+=========
+
+1)What is state 
+->it is a variable where we used to store the data 
+
+2)Purpose Of state 
+->if we want update any data on UI dynamically 
+
+3)How to Get state Variable
+->for that we have one predefined function use state 
+->useState() will return one array in that Array We have Only one element 
+
+->1st variable state variable 
+->2nd variable is setter function 
+
+3)can we update state variable without using setState()
+->yes,but ui will not update 
+
+4)Why UI will not update 
+->becoz of setState()
+
+->setState() does 2 things 
+  1)it will update the State
+  2)re render the component 
+
+->set state is Asynch function 
+
+->Function that is passed as a argument to setState() is called updater 	 
+
+->setState((prevState)=> 
+       { return prevState+1}
+	   )
+
+
+
+class 13:
+=========
+->Any Function whose name starts with the word "use",all those functions are called React Hooks
+
+Rules of Hook
+=============
+->React Hooks we can use only inside the function Component 
+->React Hooks should be called at top level the fc 
+->Hooks can not be called Outside the component or inside JSX or Inside any event Handler 
+
+
+What is React Hook 
+==================
+->React Hook is simple JS function with Some Rules 
+->you can explain above points
+
+->Why React Introduced Hooks concept
+=====================================
+->you need to know about class components 
+
+
+Routing in React 
+=================
+->Routing is a technique to swith from one componenet to another component 
+->Routing cannot be implemented using react librery
+->ReactRouter is a librery which implements routing in React Application 
+ 
+ReactRouter:
+============
+->It provides Pre-defined React component and Hooks using which we can Implement 
+routing in react application 
+
+
+->BrowserRouter 
+->Route 
+->Link
+->Outlet
+->Navigate 
+->NavLink
+->Routes 
+
+
+
+-Installtion of a Library 
+  npm install react-router-dom  ---> Package or librery to Implement Routing in React Application
+ 
+ 
+class -14
+=========
+
+configuration 
+=============
+->Browser Router is a component created by react-router-dom 
+ 1)wrap Parent component(app) of the application inside the BrowserRouter component 
+ 
+import { createRoot } from "react-dom/client";
+import App from "./App";
+import { BrowserRouter } from "react-router-dom";
+
+const root = createRoot(document.getElementById("root"));
+root.render(
+  <BrowserRouter>
+    <App />
+  </BrowserRouter>
+);
+
+ 
+ 
+ 2)change the browser url path on click of any link 
+   --add url paths to the href attribute of the anchor tag
+
+ 3)configure the route 
+   --based on url path,render the component 
+   
+ 4)Wrap All </Route> component inside the <Route></Route> component 
+ 
+ 5)Replace All the anchor tag with LINK component and replace href attribute with to props  
+ 
+ 
+ 
+ 
+What is Single Page Application 
+===============================
+->Any Application which loads a Single HTML document in the browser and its content is changed
+  dynamically using any JavaScript API s like react,angular,vue or plain js
+  
+  ex:gmail,instagram,netflix
+  
+
+->Nested Routing 
+
+
+class 15:
+=========
+
+How to send Request and Get Response
+====================================-
+1)axios(internally uses Ajax)
+
+->By using this Librery we can do network calls  
+
+2)fetch() (internally uses Ajax)
+
+->it is provided by browser 
+
+3)Ajax
+
+
+
+1)Install Axios
+  ->npm install axios
+  
+2)Import axios
+  ->import axios from "axios"
+
+3)Use Required Functions from axios to send the request 
+  
+
+-when ever we write axios.get(url) it will return one promise object 
+
+   var promiseObject=axios.get(url);
+   
+   promiseObject.then((res)=> {
+   
+   console.log("then");
+   console.log(res.data);   
+   }).
+   
+   catch((error) => {
+      console.log("error");
+      console.log(error);   
+   });
+
+
+
+
+
+
+class 16:
+=========
+->when ever certain UI need to be created based on the data then go for the map function 
+->if state is array then only we can go for map(JS)
+
+
+class 17:
+=========
+->Relationship b/w the child and parent component
+
+->Sharing the data b/w the components 
+  
+   parent -child        
+   child - parent
+   Sibling 1- Sibling 2
+
+
+->How to share the data from Parent to Child 
+->Using Props     
+
+
+
+class:18
+========
+Props Drilling
+===============
+->Props Drilling is the process of Passing the data from upper most componenet to the Lower Most
+ component 
+
+Problems:
+=========
+->things will become more complex as more componenets are nested 
+
+->if any component fails to recive the data then destination component will never recive the data 
+
+->if intermidiate component does not require the data ,then we should make data avilable to them 
+
+->go props with 1 or 2 compomenets to share 
+
+
+Context API
+===========
+->Context API is a simple technique to share the data from parent comp to child at any level
+->Context means it is like a space 
+->in this case parent will store the data inside the context and if child wants it will acess from 
+ context
+ 
+ 
+ we need to learn 3 steps 
+ ========================
+ 1)How to create context 
+ 2)How to store the data in context 
+ 3)How to acess the data from the context 
+
+1)How to create context 
+
+  import {create context} from "react"
+ -let myFirstContext =createContext();
+ ->export default myFirstContext
+ 
+ ->myFirstContext will provide predefined componet called "provider" and it takes one props
+ ->by using this one we can store the date inside the context
+ 
+ -><myFirstContext.Provider>
+  </myFirstContext.Provider>
+
+2)Render Provider component into Parent Component and pass the data to provider component as a 
+  value props
+  
+  <myFirstContext.Provider value={100}>
+  </myFirstContext.Provider>
+
+
+
+3)Make context available to all the child component of parent component by wrapping Direct child 
+ inside the provider component 
+ 
+ <myFirstContext.Provider value={100}>
+ <B/>
+  </myFirstContext.Provider>
+ 
+4)acess data from the context using useContextHook() hook
+
+   import {usecontext} from "react"
+   import myFirstContext from "./context"
+
+   let contextData=usecontext(myFirstContext); 
+
+
+->Context concept is suitable for sharing the data from parent componenet to child at any level
+
+
+class 19
+========
+->Paasing data from child to parent 
+->props and context api is not recomended when passing the data from child to parent 
+
+
+class-20
+=========
+->share the data in b/w the components especially child to parent and sibilings we will implement 
+Redux
+->Parent to child go for(props or contect api)
+->one level or max two level go for props concept and if it is more then 2 level go for context api
+  
+
+
+->When ever component get re rendered (re called the component),normal variable will loose its current value 
+->state value will not be lost on re rendering of component 
+
+->when ever you dont want to show any data on the screen such data should not be stored in 
+the state 
+
+->varables to store the data for some logic purpose  
+
+
+
+1)I want a variable where I can store the data which I do not want to show on the screen 
+2)Data of the variable should not be loosed on re rendering of the component 
+3) if i update the variable value then my component should not re render 
+
